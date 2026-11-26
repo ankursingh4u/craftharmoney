@@ -1,0 +1,194 @@
+body{margin:0}
+a{color:#D4A657;text-underline-offset:4px}a:hover{color:#F0C97E}
+::selection{background:#D4A657;color:#0E0C0A}
+:focus-visible{outline:2px solid #D4A657;outline-offset:3px}
+@keyframes chRise{from{opacity:0;transform:translateY(110%) skewY(6deg)}to{opacity:1;transform:none}}
+@keyframes chFade{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes chSpin{to{transform:rotate(360deg)}}
+@keyframes chGlow{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes chEmber{0%{transform:translateY(0) scale(1);opacity:0}10%{opacity:1}100%{transform:translateY(-520px) scale(.3);opacity:0}}
+@keyframes chMarquee{to{transform:translateX(-50%)}}
+@keyframes chShimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes chDraw{from{stroke-dashoffset:1200}to{stroke-dashoffset:0}}
+@keyframes chOpacity{from{opacity:0}to{opacity:1}}
+.ch-mask{display:block;overflow:hidden;padding-bottom:.06em}
+.ch-line{display:block;animation:chRise 800ms cubic-bezier(0.23,1,0.32,1) both}
+.ch-d1{animation-delay:100ms}.ch-d2{animation-delay:170ms}.ch-d3{animation-delay:240ms}
+.ch-fade2{animation:chFade 600ms cubic-bezier(0.23,1,0.32,1) 600ms both}
+.ch-spin{animation:chSpin 18s linear infinite;transform-origin:50% 50%}
+@keyframes chTilt{0%,100%{transform:rotate(18deg)}20%,64%{transform:rotate(55deg)}84%{transform:rotate(18deg)}}
+@keyframes chStream{0%,17%{opacity:0;transform:scaleY(0)}23%,60%{opacity:1;transform:scaleY(1)}68%,100%{opacity:0;transform:scaleY(1)}}
+@keyframes chFlowDash{to{stroke-dashoffset:-64}}
+@keyframes chFill{0%,22%{transform:scaleY(0.04);opacity:1}66%,88%{transform:scaleY(1);opacity:1}97%{transform:scaleY(1);opacity:0}100%{transform:scaleY(0.04);opacity:0}}
+@keyframes chSplash{0%,22%{opacity:0;transform:translateY(0)}30%,58%{opacity:1}26%,34%,42%,50%,58%{transform:translateY(-6px)}30%,38%,46%,54%{transform:translateY(0)}66%,100%{opacity:0}}
+@keyframes chHeat{0%,20%{opacity:.15}66%,88%{opacity:.6}100%{opacity:.15}}
+.ch-crucible{transform-box:view-box;transform-origin:150px 140px;animation:chTilt 6s cubic-bezier(0.77,0,0.175,1) infinite}
+.ch-stream{transform-box:view-box;transform-origin:240px 146px;animation:chStream 6s ease-out infinite}
+.ch-flow{animation:chFlowDash 600ms linear infinite}
+.ch-fill{transform-box:fill-box;transform-origin:bottom;animation:chFill 6s cubic-bezier(0.23,1,0.32,1) infinite}
+.ch-splash{animation:chSplash 6s ease-out infinite}
+.ch-heat{animation:chHeat 6s ease-in-out infinite}
+.ch-glow{animation:chGlow 3.5s ease-in-out infinite}
+.ch-ember{position:absolute;bottom:0;border-radius:50%;animation:chEmber linear infinite}
+.ch-track{display:flex;width:max-content;animation:chMarquee 26s linear infinite}
+.ch-track-rev{animation-direction:reverse;animation-duration:34s}
+.ch-draw{stroke-dasharray:1200;animation:chDraw 2.6s ease .4s both}
+.ch-row{transition:background-color 250ms ease}
+.ch-row .ch-bar{transition:transform 300ms cubic-bezier(0.23,1,0.32,1);transform:scaleX(0);transform-origin:left}
+.ch-row .ch-pic{transition:transform 500ms cubic-bezier(0.23,1,0.32,1)}
+.ch-row .ch-go{transition:transform 200ms cubic-bezier(0.23,1,0.32,1)}
+.ch-btn{transition:background-color 200ms ease,color 200ms ease,transform 160ms cubic-bezier(0.23,1,0.32,1)}
+.ch-btn:active{transform:scale(0.97)}
+@media (hover:hover) and (pointer:fine){
+.ch-row:hover{background-color:#1A1714}
+.ch-row:hover .ch-bar{transform:scaleX(1)}
+.ch-row:hover .ch-pic{transform:scale(1.04) rotate(-1deg)}
+.ch-row:hover .ch-go{transform:translateX(4px)}
+.ch-btn:hover{background-color:#D4A657 !important;color:#0E0C0A !important}
+}
+@keyframes gHam{0%,28%{transform:rotate(-24deg)}40%{transform:rotate(0deg)}48%{transform:rotate(-7deg)}56%{transform:rotate(0deg)}70%,100%{transform:rotate(-24deg)}}
+@keyframes gHit{0%,39%{opacity:0;transform:scale(.6)}41%{opacity:1;transform:scale(1)}50%,55%{opacity:0}56%{opacity:.8}64%,100%{opacity:0}}
+@keyframes gShine{from{stroke-dashoffset:0}to{stroke-dashoffset:-226}}
+.g-ham{transform-box:view-box;transform-origin:430px 104px;animation:gHam 3s infinite}
+.g-hit{transform-box:fill-box;transform-origin:center;animation:gHit 3s ease-out infinite}
+.g-shine{animation:gShine 2.4s linear infinite}
+@keyframes cHam{0.00%{transform:translateX(0px) rotate(-22deg)}7.00%{transform:translateX(0px) rotate(0deg)}11.00%{transform:translateX(0px) rotate(-22deg)}16.67%{transform:translateX(34px) rotate(-22deg)}23.67%{transform:translateX(34px) rotate(0deg)}27.67%{transform:translateX(34px) rotate(-22deg)}33.33%{transform:translateX(68px) rotate(-22deg)}40.33%{transform:translateX(68px) rotate(0deg)}44.33%{transform:translateX(68px) rotate(-22deg)}50.00%{transform:translateX(102px) rotate(-22deg)}57.00%{transform:translateX(102px) rotate(0deg)}61.00%{transform:translateX(102px) rotate(-22deg)}66.67%{transform:translateX(136px) rotate(-22deg)}73.67%{transform:translateX(136px) rotate(0deg)}77.67%{transform:translateX(136px) rotate(-22deg)}83.33%{transform:translateX(170px) rotate(-22deg)}90.33%{transform:translateX(170px) rotate(0deg)}94.33%{transform:translateX(170px) rotate(-22deg)}100%{transform:translateX(0px) rotate(-22deg)}}
+.c-ham{transform-box:view-box;transform-origin:300px 90px;animation:cHam 6s linear infinite}
+@keyframes cDent0{0%,6.50%{opacity:0}7.00%,93%{opacity:1}99%,100%{opacity:0}}
+.c-d0{animation:cDent0 6s linear infinite}
+@keyframes cDent1{0%,23.17%{opacity:0}23.67%,93%{opacity:1}99%,100%{opacity:0}}
+.c-d1{animation:cDent1 6s linear infinite}
+@keyframes cDent2{0%,39.83%{opacity:0}40.33%,93%{opacity:1}99%,100%{opacity:0}}
+.c-d2{animation:cDent2 6s linear infinite}
+@keyframes cDent3{0%,56.50%{opacity:0}57.00%,93%{opacity:1}99%,100%{opacity:0}}
+.c-d3{animation:cDent3 6s linear infinite}
+@keyframes cDent4{0%,73.17%{opacity:0}73.67%,93%{opacity:1}99%,100%{opacity:0}}
+.c-d4{animation:cDent4 6s linear infinite}
+@keyframes cDent5{0%,89.83%{opacity:0}90.33%,93%{opacity:1}99%,100%{opacity:0}}
+.c-d5{animation:cDent5 6s linear infinite}
+@keyframes cRing{0%{opacity:0;transform:scale(.4)}20%{opacity:.9}100%{opacity:0;transform:scale(1.8)}}
+.c-ripple{transform-box:fill-box;transform-origin:center;animation:cRing 1s ease-out infinite}
+@keyframes sTorch{0%,8%{opacity:0}14%,52%{opacity:1}58%,100%{opacity:0}}
+@keyframes sFlick{0%{transform:scale(1,1)}50%{transform:scale(.92,1.08)}100%{transform:scale(1.04,.96)}}
+@keyframes sHeat{0%,12%{opacity:0}48%{opacity:.95}70%{opacity:.2}80%,100%{opacity:0}}
+@keyframes sFlash{0%,44%{opacity:0;transform:scale(.4)}47%{opacity:1;transform:scale(1.2)}54%,100%{opacity:0;transform:scale(1)}}
+@keyframes sShine{0%,72%{stroke-dashoffset:0;opacity:0}74%{opacity:1}96%{stroke-dashoffset:-460;opacity:1}100%{stroke-dashoffset:-460;opacity:0}}
+.s-torch{animation:sTorch 6s ease-out infinite}
+.s-flame{transform-box:fill-box;transform-origin:100% 50%;animation:sFlick 140ms ease-in-out infinite alternate}
+.s-heat{animation:sHeat 6s ease-in-out infinite}
+.s-flash{transform-box:fill-box;transform-origin:center;animation:sFlash 6s ease-out infinite}
+.s-shine{animation:sShine 6s linear infinite}
+@keyframes pSpin{to{stroke-dashoffset:-120}}
+@keyframes pRise{0%{transform:scale(1.25,.22);opacity:1}62%,86%{transform:scale(1,1);opacity:1}96%{transform:scale(1,1);opacity:0}100%{transform:scale(1.25,.22);opacity:0}}
+.p-spin{animation:pSpin 700ms linear infinite}
+.p-pot{transform-box:fill-box;transform-origin:50% 100%;animation:pRise 7s cubic-bezier(0.23,1,0.32,1) infinite}
+@keyframes sb0{0%,4%{transform:scaleY(0)}18%,90%{transform:scaleY(1);opacity:1}97%,100%{transform:scaleY(1);opacity:0}}
+.sb0{transform-box:fill-box;transform-origin:50% 100%;animation:sb0 8s ease-out infinite}
+@keyframes ss0{0%,4%{opacity:0}4.5%,18%{opacity:1}18.5%,100%{opacity:0}}
+.ss0{animation:ss0 8s linear infinite}
+@keyframes sb1{0%,20%{transform:scaleY(0)}34%,90%{transform:scaleY(1);opacity:1}97%,100%{transform:scaleY(1);opacity:0}}
+.sb1{transform-box:fill-box;transform-origin:50% 100%;animation:sb1 8s ease-out infinite}
+@keyframes ss1{0%,20%{opacity:0}20.5%,34%{opacity:1}34.5%,100%{opacity:0}}
+.ss1{animation:ss1 8s linear infinite}
+@keyframes sb2{0%,36%{transform:scaleY(0)}50%,90%{transform:scaleY(1);opacity:1}97%,100%{transform:scaleY(1);opacity:0}}
+.sb2{transform-box:fill-box;transform-origin:50% 100%;animation:sb2 8s ease-out infinite}
+@keyframes ss2{0%,36%{opacity:0}36.5%,50%{opacity:1}50.5%,100%{opacity:0}}
+.ss2{animation:ss2 8s linear infinite}
+@keyframes sb3{0%,52%{transform:scaleY(0)}66%,90%{transform:scaleY(1);opacity:1}97%,100%{transform:scaleY(1);opacity:0}}
+.sb3{transform-box:fill-box;transform-origin:50% 100%;animation:sb3 8s ease-out infinite}
+@keyframes ss3{0%,52%{opacity:0}52.5%,66%{opacity:1}66.5%,100%{opacity:0}}
+.ss3{animation:ss3 8s linear infinite}
+@keyframes sb4{0%,68%{transform:scaleY(0)}82%,90%{transform:scaleY(1);opacity:1}97%,100%{transform:scaleY(1);opacity:0}}
+.sb4{transform-box:fill-box;transform-origin:50% 100%;animation:sb4 8s ease-out infinite}
+@keyframes ss4{0%,68%{opacity:0}68.5%,82%{opacity:1}82.5%,100%{opacity:0}}
+.ss4{animation:ss4 8s linear infinite}
+.ch-steps li::marker{color:#D4A657;font-family:"Playfair Display",Georgia,serif;font-style:italic}
+html{scroll-behavior:smooth}
+.sf-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;background:#D4A657;transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.sf-rail{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:55;display:none;flex-direction:column;gap:6px;padding:10px 0}
+.sf-rail a{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-height:36px;color:#F2EBE0;text-decoration:none;font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.5;transition:opacity 200ms ease}
+.sf-rail a:hover{opacity:1}
+.sf-rail .sf-dot{width:8px;height:8px;border-radius:50%;background:#F2EBE0;transition:transform 200ms cubic-bezier(0.23,1,0.32,1)}
+@media (min-width:1200px){.sf-rail{display:flex}}
+@keyframes sfGrow{to{transform:scaleX(1)}}
+@keyframes sfHeroOut{to{opacity:.15;transform:translateY(-90px)}}
+@keyframes sfHeroVis{to{opacity:.3;transform:translateY(120px) scale(.9)}}
+@keyframes sfCurtain{from{clip-path:inset(14% 20% 14% 20%);opacity:.2}to{clip-path:inset(0 0 0 0);opacity:1}}
+@keyframes sfZoom{from{transform:scale(1.14)}to{transform:scale(1)}}
+@keyframes sfRise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes sfStep{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@keyframes sfLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes sfCta{from{opacity:.2;transform:scale(.92)}to{opacity:1;transform:none}}
+@keyframes sfActive{0%,100%{opacity:.5}8%,92%{opacity:1;color:#D4A657}}
+@keyframes sfDot{0%,100%{transform:scale(1);background:#F2EBE0}8%,92%{transform:scale(1.8);background:#D4A657}}
+@supports (animation-timeline: view()){
+.sf-progress{animation:sfGrow linear both;animation-timeline:scroll(root block)}
+.sf-hero-out{animation:sfHeroOut linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
+.sf-hero-vis{animation:sfHeroVis linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
+.sf-stage{animation:sfCurtain linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+.sf-stage > svg{animation:sfZoom linear both;animation-timeline:view();animation-range:entry 0% cover 50%}
+.sf-text > *{animation:sfRise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+.sf-text > :nth-child(2){animation-range:entry 10% cover 22%}
+.sf-text > :nth-child(3){animation-range:entry 20% cover 26%}
+.sf-text > :nth-child(4){animation-range:entry 25% cover 30%}
+.sf-text > :nth-child(5),.sf-text > :nth-child(6){animation-range:entry 30% cover 34%}
+.sf-text .ch-steps{animation:none}
+.sf-text .ch-steps li{animation:sfStep linear both;animation-timeline:view();animation-range:entry 20% cover 30%}
+.sf-rise{animation:sfRise linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+.sf-line{animation:sfLine linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
+.sf-how > *{animation:sfRise linear both;animation-timeline:view();animation-range:entry 0% cover 25%}
+.sf-how > :nth-child(2){animation-range:entry 10% cover 30%}
+.sf-how > :nth-child(3){animation-range:entry 20% cover 35%}
+.sf-how > :nth-child(4){animation-range:entry 30% cover 40%}
+.sf-cta{animation:sfCta linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+.sf-r-gold{animation:sfActive linear both;animation-timeline:--t-gold;animation-range:cover 0% cover 100%}
+.sf-r-gold .sf-dot{animation:sfDot linear both;animation-timeline:--t-gold;animation-range:cover 0% cover 100%}
+.sf-r-copper{animation:sfActive linear both;animation-timeline:--t-copper;animation-range:cover 0% cover 100%}
+.sf-r-copper .sf-dot{animation:sfDot linear both;animation-timeline:--t-copper;animation-range:cover 0% cover 100%}
+.sf-r-silver{animation:sfActive linear both;animation-timeline:--t-silver;animation-range:cover 0% cover 100%}
+.sf-r-silver .sf-dot{animation:sfDot linear both;animation-timeline:--t-silver;animation-range:cover 0% cover 100%}
+.sf-r-pottery{animation:sfActive linear both;animation-timeline:--t-pottery;animation-range:cover 0% cover 100%}
+.sf-r-pottery .sf-dot{animation:sfDot linear both;animation-timeline:--t-pottery;animation-range:cover 0% cover 100%}
+.sf-r-sand{animation:sfActive linear both;animation-timeline:--t-sand;animation-range:cover 0% cover 100%}
+.sf-r-sand .sf-dot{animation:sfDot linear both;animation-timeline:--t-sand;animation-range:cover 0% cover 100%}
+}
+@keyframes tkFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@keyframes tkGlint{0%,60%,100%{opacity:0}75%{opacity:.9}}
+.tk-float{animation:tkFloat 4s ease-in-out infinite}
+.tk-glint{animation:tkGlint 3s ease-in-out infinite}
+.tk-card .tk-card-in{transition:transform 450ms cubic-bezier(0.23,1,0.32,1),box-shadow 450ms ease}
+.tk-card:active .tk-card-in{transform:translateY(-10px) rotate(0deg) scale(0.98) !important}
+.tk-item{transition:opacity 300ms ease,transform 400ms cubic-bezier(0.23,1,0.32,1)}
+.tk-item.is-off{opacity:0;transform:translateY(-40px) scale(.9);pointer-events:none}
+.tk-item .tk-swing{transform-origin:50% 0;transition:transform 500ms cubic-bezier(0.23,1,0.32,1)}
+.tk-chip{transition:background-color 200ms ease,color 200ms ease,border-color 200ms ease,transform 160ms cubic-bezier(0.23,1,0.32,1)}
+.tk-chip:active{transform:scale(0.97)}
+.tk-chip.is-on{background:#D4A657 !important;color:#0E0C0A !important;border-color:#D4A657 !important}
+.tk-chip.is-on .tk-count{background:#0E0C0A !important;color:#D4A657 !important}
+@media (hover:hover) and (pointer:fine){
+.tk-card:hover .tk-card-in{transform:translateY(-18px) rotate(0deg) scale(1.03) !important;box-shadow:0 30px 60px -20px rgba(212,166,87,.45) !important}
+.tk-item:hover .tk-swing{transform:translateY(8px) scale(1.12)}
+.tk-chip:not(.is-on):hover{border-color:#D4A657 !important}
+}
+@supports (animation-timeline: view()){
+.tk-fan > *{animation:sfRise linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+.tk-fan > :nth-child(1),.tk-fan > :nth-child(5){animation-range:entry 20% cover 40%}
+.tk-fan > :nth-child(2),.tk-fan > :nth-child(4){animation-range:entry 10% cover 35%}
+.tk-rail{animation:sfRise linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+}
+@media (prefers-reduced-motion: reduce){
+.tk-float,.tk-glint{animation:none !important}
+.tk-fan > *,.tk-rail{animation:none !important;opacity:1 !important;transform:none !important}
+.tk-item.is-off{transform:none}
+.ch-line,.ch-fade2{animation:chOpacity 400ms ease both !important;animation-timeline:auto !important}
+html{scroll-behavior:auto}
+.sf-hero-out,.sf-hero-vis,.sf-stage,.sf-stage > svg,.sf-text > *,.sf-text .ch-steps li,.sf-rise,.sf-how > *,.sf-cta{animation:none !important;opacity:1 !important;transform:none !important;clip-path:none !important}
+.ch-spin,.ch-ember,.ch-track,.ch-glow,.ch-crucible,.ch-stream,.ch-flow,.ch-fill,.ch-splash,.ch-heat{animation:none !important}
+.ch-ember,.ch-splash{display:none}
+.g-ham,.g-hit,.g-shine,.c-ham,.c-ripple,.c-d0,.c-d1,.c-d2,.c-d3,.c-d4,.c-d5,.s-torch,.s-flame,.s-heat,.s-flash,.s-shine,.p-spin,.p-pot,.sb0,.ss0,.sb1,.ss1,.sb2,.ss2,.sb3,.ss3,.sb4,.ss4{animation:none !important}
+.g-ham{transform:rotate(-12deg)}.g-hit,.c-ripple,.s-flash,.s-shine,.ss0,.ss1,.ss2,.ss3,.ss4{opacity:0}.c-ham{transform:translateX(102px) rotate(-22deg)}.s-heat{opacity:.4}
+.ch-crucible{transform:rotate(55deg)}
+.ch-fill{transform:scaleY(0.6)}
+.ch-row .ch-bar,.ch-row .ch-pic,.ch-row .ch-go,.ch-btn{transition:opacity 200ms ease,background-color 200ms ease,color 200ms ease !important}
+.ch-row:hover .ch-pic,.ch-row:hover .ch-go,.ch-btn:active{transform:none !important}
+}
